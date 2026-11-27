@@ -2,8 +2,14 @@
 """Entry program for make.fun contest "One Emoji, One Dream Vacation"
 (slug u-grand-elephant-19-one-emoji-one-dream-vacation-62879a35).
 
-Writes the entry text to entry.txt under MAKEFUN_OUTPUT_DIR
-(default /output). The entry is a single emoji with no trailing newline.
+Gate: the program writes one file, /output/entry.txt, holding UTF-8 text
+of 1 to 8 characters (Unicode code points), not only whitespace.
+
+Why this emoji: the brief asks for a whole dream vacation in a single
+emoji. One tropical drink is the entire holiday in a single code point —
+beach, sun, a cold drink in hand, and absolutely nothing on the schedule.
+No plane, no itinerary, no sightseeing: just arrival at the state of
+doing nothing, which is what a dream vacation actually is.
 """
 
 import os
